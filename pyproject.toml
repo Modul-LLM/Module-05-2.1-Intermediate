@@ -1,0 +1,11 @@
+[project]
+name = "intermediate-01"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.4.1",
+    "scrapy>=2.13.4",
+    "trafilatura>=2.0.0",
+]
